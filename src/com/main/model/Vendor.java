@@ -4,6 +4,9 @@ public class Vendor {
     int id;
     String name;
 
+    public Vendor() {
+    }
+
     public int getId() {
         return id;
     }
