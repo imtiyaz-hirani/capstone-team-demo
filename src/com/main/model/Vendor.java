@@ -7,6 +7,9 @@ public class Vendor {
     String name;
     private List<Customer> list;
 
+    public Vendor() {
+    }
+
     public int getId() {
         return id;
     }
